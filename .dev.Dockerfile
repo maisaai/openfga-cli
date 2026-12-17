@@ -1,8 +1,8 @@
-# Maisa fork: builder pinned to a chainguard/go digest with Go >= 1.27.4
-# (go1.27.2 has CVE-2026-111943 and go1.27.3 CVE-2026-97054), -trimpath and
+# Maisa fork: builder pinned to a chainguard/go digest with Go >= 1.27.5
+# (go1.27.4 has CVE-2026-97044 and CVE-2026-97047, among others), -trimpath and
 # upstream's "-s -w" ldflags, and the Apache-2.0 LICENSE shipped at /LICENSE
 # next to /fga, the layout maisa-helm-tools copies from.
-FROM cgr.dev/chainguard/go:latest@sha256:b49aac675fb8613c532b0dd60492f2afa8af358590817d8cede2e5c4c47bd0e3 AS builder
+FROM cgr.dev/chainguard/go:1.27.5@sha256:3cf0f74ef97e2085ae7cfe05c06d434e2b7ea60f1ff65e2cafd6458ca520ccdc AS builder
 
 WORKDIR /app
 
